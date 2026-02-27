@@ -1,0 +1,15 @@
+{
+  "name": "pai-packs",
+  "version": "1.0.0",
+  "description": "Distributable PAI skill packs for AI CLI tools",
+  "scripts": {
+    "validate": "bun run Tools/validate-pack.ts",
+    "validate:pack": "bun run Tools/validate-pack.ts"
+  },
+  "author": "Dale Pike",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dalepike-VT/pai-packs.git"
+  }
+}

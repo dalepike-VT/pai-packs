@@ -1,0 +1,26 @@
+# Personal Reference Blocklist
+# validate-pack.ts checks all pack source files for these patterns.
+# If any match is found, validation fails.
+# One pattern per line. Lines starting with # are comments.
+
+# Absolute home directory paths
+/Users/dalepike/
+/home/dalepike/
+
+# PAI-internal paths (should not appear in distributable packs)
+.claude/MEMORY/
+vault/
+inbox/
+projects/
+
+# Email addresses
+@vt.edu
+
+# API key patterns (should never be in source)
+AMADEUS_API_KEY=
+AMADEUS_API_SECRET=
+sk-ant-
+sk-proj-
+API_KEY=
+Bearer eyJ
+ELEVENLABS_API_KEY=
