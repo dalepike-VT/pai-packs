@@ -9,9 +9,9 @@
 
 # PAI-internal paths (should not appear in distributable packs)
 .claude/MEMORY/
-vault/
-inbox/
-projects/
+PAI_extension/vault/
+PAI_extension/inbox/
+PAI_extension/projects/
 
 # Email addresses
 @vt.edu
