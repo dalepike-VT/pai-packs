@@ -14,7 +14,7 @@ Each pack's `src/skills/<Name>/` directory mirrors the installation target. Copy
 
 **Installation:**
 ```bash
-cp -r Packs/pai-board-capture/src/skills/BoardCapture/ ~/.claude/skills/BoardCapture/
+cp -r Packs/pai-higher-ed-unit-research/src/skills/HigherEdUnitResearch/ ~/.claude/skills/HigherEdUnitResearch/
 ```
 
 **Activation:** Claude Code auto-discovers `SKILL.md` files in the skills directory. The frontmatter `description` field triggers activation when user intent matches.
@@ -27,7 +27,7 @@ cp -r Packs/pai-board-capture/src/skills/BoardCapture/ ~/.claude/skills/BoardCap
 
 **Installation:**
 ```bash
-cp -r Packs/pai-board-capture/src/skills/BoardCapture/ ~/.opencode/skills/BoardCapture/
+cp -r Packs/pai-higher-ed-unit-research/src/skills/HigherEdUnitResearch/ ~/.opencode/skills/HigherEdUnitResearch/
 ```
 
 **Activation:** Register the skill in your opencode configuration. Refer to OpenCode documentation for skill discovery settings.

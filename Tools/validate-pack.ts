@@ -11,7 +11,7 @@
  *
  * Usage:
  *   bun run Tools/validate-pack.ts                      # Validate all packs
- *   bun run Tools/validate-pack.ts pai-board-capture     # Validate specific pack
+ *   bun run Tools/validate-pack.ts pai-higher-ed-unit-research     # Validate specific pack
  *   bun run Tools/validate-pack.ts --changed-only        # Validate changed packs (CI)
  */
 
@@ -340,7 +340,7 @@ PAI Pack Validator
 
 Usage:
   bun run Tools/validate-pack.ts                      # Validate all packs
-  bun run Tools/validate-pack.ts pai-board-capture     # Validate specific pack
+  bun run Tools/validate-pack.ts pai-higher-ed-unit-research     # Validate specific pack
   bun run Tools/validate-pack.ts --changed-only        # Validate changed packs (CI)
 
 Pack Types:

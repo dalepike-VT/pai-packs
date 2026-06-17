@@ -6,7 +6,6 @@ Distributable skill and agent packs for AI CLI tools. Each pack is a self-contai
 
 | Pack | Type | Description | Platform | Tier |
 |------|------|-------------|----------|------|
-| [pai-board-capture](Packs/pai-board-capture/) | skill | Multi-pass whiteboard photo extraction via Claude Vision | agnostic | Production |
 | [pai-higher-ed-unit-research](Packs/pai-higher-ed-unit-research/) | skill | Research and profile organizational units in higher education | agnostic | Production |
 | [pai-travel-hacker](Packs/pai-travel-hacker/) | skill | Travel cost comparison with Amadeus GDS integration | agnostic | Production |
 | [pai-learning-science-expert](Packs/pai-learning-science-expert/) | skill | Learning science reference library with progressive disclosure | agnostic | Production |
@@ -21,8 +20,8 @@ Distributable skill and agent packs for AI CLI tools. Each pack is a self-contai
 To install a pack, read its `INSTALL.md`:
 
 ```
-Read Packs/pai-board-capture/INSTALL.md and follow the installation steps.
-Copy files from src/skills/BoardCapture/ to the user's skills directory.
+Read Packs/pai-higher-ed-unit-research/INSTALL.md and follow the installation steps.
+Copy files from src/skills/HigherEdUnitResearch/ to the user's skills directory.
 Then run through VERIFY.md to confirm success.
 ```
 
@@ -37,10 +36,10 @@ Browse `Packs/` to see all available packs. Each pack is self-contained with REA
 git clone https://github.com/dalepike-VT/pai-packs.git
 
 # Copy a skill to your AI tool's skills directory
-cp -r pai-packs/Packs/pai-board-capture/src/skills/BoardCapture/ ~/.claude/skills/BoardCapture/
+cp -r pai-packs/Packs/pai-higher-ed-unit-research/src/skills/HigherEdUnitResearch/ ~/.claude/skills/HigherEdUnitResearch/
 
 # Or for OpenCode
-cp -r pai-packs/Packs/pai-board-capture/src/skills/BoardCapture/ ~/.opencode/skills/BoardCapture/
+cp -r pai-packs/Packs/pai-higher-ed-unit-research/src/skills/HigherEdUnitResearch/ ~/.opencode/skills/HigherEdUnitResearch/
 ```
 
 ### Bundle Install
@@ -85,7 +84,7 @@ See [docs/HARNESS-AGNOSTIC-GUIDE.md](docs/HARNESS-AGNOSTIC-GUIDE.md) for how dif
 bun run validate
 
 # Validate a specific pack
-bun run validate pai-board-capture
+bun run validate pai-higher-ed-unit-research
 ```
 
 The validator checks:
